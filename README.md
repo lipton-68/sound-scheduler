@@ -11,6 +11,8 @@
 - Фоновая работа через `AlarmManager.setAlarmClock` и `ForegroundService` (`foregroundServiceType="mediaPlayback"`), кнопка «Стоп» в уведомлении и восстановление расписания после перезагрузки (`BOOT_COMPLETED`).
 - Журнал срабатываний и ошибок, локальное сохранение правил в `SharedPreferences`.
 
+## Можете скачать апк сразу или:
+
 ## Стек
 - AGP `9.5.0` (built-in Kotlin, без плагина `org.jetbrains.kotlin.android`)
 - Gradle `9.6.0`
